@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{var k=sessionStorage.getItem('bxs');if(k){sessionStorage.removeItem('bxs');document.documentElement.setAttribute('data-sl',k);setTimeout(function(){document.documentElement.removeAttribute('data-sl')},5000)}}catch(e){}</script><style>html[data-sl]::before{content:"";position:fixed;inset:0;z-index:2147483000;background:#00005b}html[data-sl=design]::before{background:#330000}html[data-sl=home]::before{background:#4192e1}</style>
+
 <meta name="theme-color" content="#f3f8ff">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boubaker | Video Editor &amp; Motion Designer for SaaS</title>
@@ -28,10 +30,7 @@
 {"@type":"Person","@id":"https://www.boubakerfolio.site/#person","name":"Boubaker","url":"https://www.boubakerfolio.site/","jobTitle":"Video Editor & Motion Designer","image":"https://raw.githubusercontent.com/islambbkr213-collab/boubakerxs/main/thumbnail-1600.jpg?v=2","description":"Video editor and motion designer for SaaS teams and creators.","knowsAbout":["Video editing","Motion design","SaaS product videos","YouTube videos","Short-form video","After Effects","Premiere Pro"],"address":{"@type":"PostalAddress","addressCountry":"DZ"},"sameAs":["https://www.behance.net/boubakeboubake","https://www.upwork.com/freelancers/~01b1f386e63a808b0c"]}
 ]}
 </script>
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/ico/editing-32.png?v=2"><link rel="icon" type="image/png" sizes="192x192" href="/assets/ico/editing-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/ico/editing-apple.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://wpvpbfmjuzqsmdowvpct.supabase.co" crossorigin>
 <link rel="dns-prefetch" href="https://i.ytimg.com">
@@ -523,10 +522,10 @@ nav .pill{padding:8px 18px;font-size:13px}
     <li><a href="#proof">Reviews</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li class="only-m"><a href="/design">Design portfolio →</a></li>
+    <li class="only-m"><a href="/design" data-slice="design">Design portfolio →</a></li>
   </ul>
   <div class="nav-cta">
-    <a class="nav-link" href="/design">Design portfolio →</a>
+    <a class="nav-link" href="/design" data-slice="design">Design portfolio →</a>
     <a class="pill" href="#book">Book a call</a>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
       <svg class="m" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
@@ -576,7 +575,7 @@ nav .pill{padding:8px 18px;font-size:13px}
 
   <!-- DESIGN PORTFOLIO -->
   <section id="design">
-    <a class="bh-band" href="/design">
+    <a class="bh-band" href="/design" data-slice="design">
       <div><h2>Design portfolio</h2><p>Logos, branding, 3D and social media design.</p><span class="pill">Open design portfolio →</span></div>
       <div class="bh-mark" aria-hidden="true">Bē</div>
     </a>
@@ -600,7 +599,7 @@ nav .pill{padding:8px 18px;font-size:13px}
 <div><dt>Works with</dt><dd>SaaS teams &amp; creators</dd></div>
 <div><dt>Availability</dt><dd>Freelance &amp; long-term</dd></div>
 </dl>
-<div class="ab-cta"><a class="pill" href="/design">Design portfolio →</a><a class="pill ghost" href="#book">Book a call</a></div>
+<div class="ab-cta"><a class="pill" href="/design" data-slice="design">Design portfolio →</a><a class="pill ghost" href="#book">Book a call</a></div>
 </div>
 </div>
 </section>
@@ -1059,5 +1058,6 @@ p.addEventListener('pointerleave',()=>{p.style.transform=''});
 /* offline-friendly repeat visits */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
+<script src="/assets/slice.js" data-page="editing" defer></script>
 </body>
 </html>

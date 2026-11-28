@@ -2,12 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{var k=sessionStorage.getItem('bxs');if(k){sessionStorage.removeItem('bxs');document.documentElement.setAttribute('data-sl',k);setTimeout(function(){document.documentElement.removeAttribute('data-sl')},5000)}}catch(e){}</script><style>html[data-sl]::before{content:"";position:fixed;inset:0;z-index:2147483000;background:#00005b}html[data-sl=design]::before{background:#330000}html[data-sl=home]::before{background:#4192e1}</style>
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Boubaker | Design Portfolio 2026</title>
 <meta name="description" content="Design portfolio of Boubaker: logos, branding, 3D design, social media, app store listings and apparel graphics.">
 <meta name="theme-color" content="#4192e1"><link rel="canonical" href="https://www.boubakerfolio.site/design">
 <meta property="og:type" content="website"><meta property="og:url" content="https://www.boubakerfolio.site/design"><meta property="og:title" content="Boubaker | Design Portfolio 2026"><meta property="og:image" content="https://www.boubakerfolio.site/assets/dp/p09.webp">
-<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/ico/design-32.png?v=2"><link rel="icon" type="image/png" sizes="192x192" href="/assets/ico/design-192.png?v=2"><link rel="apple-touch-icon" sizes="180x180" href="/assets/ico/design-apple.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--s1:#4192e1;--s2:#a1dbef;--lime:#e9ff5a;--mute:rgba(255,255,255,.5);--line:rgba(255,255,255,.75);--ease:cubic-bezier(.16,1,.3,1);--pad:clamp(18px,3.4vw,48px)}
@@ -105,8 +107,8 @@ header.off{opacity:0!important;transform:translateY(-14px)!important;pointer-eve
 <section id="experience" class="page"><div class="xp" id="xp"></div></section>
 
 <div id="projects"></div>
-<section class="end"><div class="top"><a href="/">Boubaker.</a><span>Portfolio</span><span>2026</span></div><p class="rv">Thank you for viewing my portfolio. I'm always open to new projects and collaborations, so feel free to reach out anytime</p>
-<div class="ft"><a class="x" href="#"><svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.3l-7.2 8.3 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.3H8l4.7 6.2 5.5-6.2Zm-1.2 17.5h1.8L7.1 4.2H5.1l11.9 15.6Z"/></svg>@Boubaker</a><svg class="ht" viewBox="0 0 24 24"><path d="M12 21.4C5 15.6 2 12.3 2 8.6 2 5.7 4.3 3.5 7.1 3.5c1.9 0 3.7 1 4.9 2.7 1.2-1.7 3-2.7 4.9-2.7C19.7 3.5 22 5.7 22 8.6c0 3.7-3 7-10 12.8Z"/></svg><a class="sw" href="/editing">Editing portfolio →</a></div></section>
+<section class="end"><div class="top"><a href="/" data-slice="home">Boubaker.</a><span>Portfolio</span><span>2026</span></div><p class="rv">Thank you for viewing my portfolio. I'm always open to new projects and collaborations, so feel free to reach out anytime</p>
+<div class="ft"><a class="x" href="#"><svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.3l-7.2 8.3 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.3H8l4.7 6.2 5.5-6.2Zm-1.2 17.5h1.8L7.1 4.2H5.1l11.9 15.6Z"/></svg>@Boubaker</a><svg class="ht" viewBox="0 0 24 24"><path d="M12 21.4C5 15.6 2 12.3 2 8.6 2 5.7 4.3 3.5 7.1 3.5c1.9 0 3.7 1 4.9 2.7 1.2-1.7 3-2.7 4.9-2.7C19.7 3.5 22 5.7 22 8.6c0 3.7-3 7-10 12.8Z"/></svg><a class="sw" href="/editing" data-slice="editing">Editing portfolio →</a></div></section>
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
@@ -143,5 +145,6 @@ const lb=document.getElementById("lb"),li=lb.querySelector("img");
 document.addEventListener("click",e=>{const c=e.target.closest(".proj .c");if(!c)return;li.src=c.querySelector("img").src;lb.classList.add("on")});
 lb.onclick=()=>lb.classList.remove("on");addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
 </script>
+<script src="/assets/slice.js" data-page="design" defer></script>
 </body>
 </html>
