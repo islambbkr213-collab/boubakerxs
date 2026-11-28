@@ -24,7 +24,6 @@
 html,body{height:100%;margin:0}
 body{color:#fff;font:600 16px/1.3 "SF Pro Rounded",ui-rounded,"SF Pro Display",-apple-system,"Nunito",system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:linear-gradient(180deg,#4192e1,#a1dbef) fixed #a1dbef;overflow:hidden}
 main{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:clamp(34px,6vw,64px);padding:calc(env(safe-area-inset-top,0px) + 24px) 20px calc(env(safe-area-inset-bottom,0px) + 24px)}
-.wm{position:fixed;top:calc(env(safe-area-inset-top,0px) + 20px);left:0;right:0;text-align:center;font-size:13px;font-weight:500;opacity:0;animation:fade 1.4s var(--ease) .1s forwards}
 .row{display:flex;gap:clamp(26px,7vw,90px);align-items:flex-start;justify-content:center}
 .app{display:grid;justify-items:center;gap:16px;color:#fff;text-decoration:none;outline:none;-webkit-tap-highlight-color:transparent;opacity:0;transform:scale(.4) translateY(40px);animation:pop 1.3s var(--spring) forwards}
 .app:nth-child(2){animation-delay:.18s}
@@ -43,11 +42,10 @@ main{min-height:100svh;display:grid;place-content:center;justify-items:center;ga
 @keyframes fade{to{opacity:1}}
 @keyframes flt{50%{transform:translateY(-6px)}}
 @media(max-width:520px){.row{gap:22px}.ic{width:clamp(110px,38vw,150px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.app,.wm{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.app{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="wm">Boubaker. · 2026</div>
 <main>
 <div class="row">
 <a class="app e" href="/editing" data-slice="editing"><div class="float"><div class="ic" id="ie"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10.2-6.8c.6-.4.6-1.3 0-1.7L9.6 4.4C8.9 3.9 8 4.4 8 5.2Z"/></svg></div></div><span class="lb">Editingfolio</span></a>
